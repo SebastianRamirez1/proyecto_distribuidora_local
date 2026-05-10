@@ -1,0 +1,71 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Environment ###
+.env
+.env.local
+*.env.local
+application-local.yml
+application-secrets.yml
+
+### Frontend static build (generado por Vite, no versionar) ###
+src/main/resources/static/assets/
+src/main/resources/static/index.html
+
+### Base de datos local H2 (datos del negocio, no versionar) ###
+data/
+*.mv.db
+*.trace.db
+
+### Instalador generado ###
+dist/
+
+### Logs ###
+*.log
+logs/
+
+### Node / Frontend ###
+frontend/node_modules/
+frontend/dist/
+frontend/.pnp
+frontend/.pnp.js
+frontend/.yarn/
+frontend/pnpm-lock.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
