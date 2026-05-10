@@ -33,3 +33,11 @@ server:
   error:
     include-message: never
     include-stacktrace: never
+
+logging:
+  file:
+    name: ./logs/distribuidora.log
+  logback:
+    rollingpolicy:
+      max-file-size: 5MB
+      max-history: 7
